@@ -1,6 +1,8 @@
 name: host-tests
 
 on:
+  push:
+    branches: [ test ]
   workflow_dispatch:
 
 permissions:
